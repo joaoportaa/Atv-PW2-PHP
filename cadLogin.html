@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LearnFlow App</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="logincard">
+    <div id="auth-section">
+      <h1 >LearnFlow</h1>
+      <p>Login seguro</p>
+
+      <form id="form-auth" onsubmit="event.preventDefault()">
+        <input id="email" type="email" placeholder="Seu email" required />
+        <input id="password" type="password" placeholder="Sua senha" required />
+
+        <div class="row">
+        <a href="home.html">
+          <button id="btn-signin" type="submit">Entrar</button>
+        </a>
+        <a href="cadastro.html">
+          <button id="btn-signup" type="button" class="outline">Criar Conta</button>
+        </a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+<script src="script.js" type="module"></script> <script src="firebase.js" type="module"></script>
+<script src="auth.js" type="module"></script>
+<script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js"></script>
+</body>
+
+</html>
